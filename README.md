@@ -84,6 +84,22 @@ The testbench exercises:
 - Clock domain crossing scenarios
 - Reset conditions
 
+### Simulation Waveform
+
+Below is a sample waveform showing the async FIFO in operation, demonstrating proper data transfer, flag generation, and clock domain crossing:
+
+![Async FIFO Simulation Waveform](waveform.png)
+
+The waveform shows:
+- **Write clock (clk_0)**: Write domain clock
+- **Read clock (rclk_0)**: Read domain clock (different frequency)
+- **Write data (wdata_0)**: Data being written to FIFO
+- **Write pointer**: Gray-coded write pointer synchronized to read domain
+- **Read pointer**: Gray-coded read pointer synchronized to write domain
+- **Full flag (wfull_0)**: Asserted when FIFO is full
+- **Empty flag (rempty_0)**: Asserted when FIFO is empty
+- **Read data (rdata_0)**: Data being read from FIFO
+
 ## Design Principles
 
 This implementation follows the industry-standard techniques described in **"Simulation and Synthesis Techniques for Asynchronous FIFO Design"** by Clifford E. Cummings, which provides comprehensive coverage of:

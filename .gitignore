@@ -1,0 +1,59 @@
+# Xilinx/FPGA Project Files
+*.xci
+*.bd
+*.bda
+*.xise
+*.ise
+*.ncf
+*.ncd
+*.ngc
+*.ngd
+*.pad
+*.par
+*.pcf
+*.bit
+*.bin
+*.mcs
+
+# Vivado
+*.vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.ip_utils/
+*.runs/
+*.sim/
+*.srcs/
+*.Xil/
+
+# ISE
+*.lso
+*.xst
+*.bld
+*.map
+*.mrp
+*.npl
+*.rpt
+*.srp
+*.ptwx
+
+# Simulation
+*.vcd
+*.wdb
+*.shm
+*.sdb
+*.trn
+*.vpd
+
+# Common
+*.log
+*.jou
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
